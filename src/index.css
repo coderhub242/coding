@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Educational Platform Design System for MIITJEE Digital
+All colors MUST be HSL for proper theme compatibility.
+*/
+
+@layer base {
+  :root {
+    /* Core Background & Text */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 27%;
+
+    /* Card Components */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    /* Popover/Dropdown Components */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    /* Primary Brand Colors - MIITJEE Purple Theme */
+    --primary: 258 84% 46%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 258 84% 60%;
+
+    /* Secondary Colors - Clean Gray */
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 215 25% 27%;
+
+    /* Muted/Subtle Colors */
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Accent Colors - MIITJEE Yellow for highlights */
+    --accent: 60 100% 50%;
+    --accent-foreground: 258 84% 46%;
+
+    /* Destructive/Error Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border & Input */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 258 84% 46%;
+
+    /* Design System Enhancements */
+    --radius: 0.75rem;
+    
+    /* MIITJEE Theme Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(258 84% 46%), hsl(258 84% 60%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(258 20% 98%));
+    
+    /* Shadows for Depth */
+    --shadow-elegant: 0 10px 25px -5px hsl(258 84% 46% / 0.1);
+    --shadow-card: 0 4px 15px -2px hsl(258 84% 46% / 0.08);
+    
+    /* Animation Variables */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Educational Platform */
+    --background: 215 28% 17%;
+    --foreground: 0 0% 98%;
+
+    --card: 215 28% 17%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 215 28% 17%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary remains bright in dark mode */
+    --primary: 258 84% 60%;
+    --primary-foreground: 215 28% 17%;
+    --primary-glow: 258 84% 70%;
+
+    --secondary: 215 25% 25%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 215 25% 25%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 25% 25%;
+    --input: 215 25% 25%;
+    --ring: 213 94% 68%;
+    
+    /* Dark Mode Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(213 94% 68%), hsl(213 94% 58%));
+    --gradient-subtle: linear-gradient(180deg, hsl(215 28% 17%), hsl(215 25% 20%));
+    
+    /* Dark Mode Shadows */
+    --shadow-elegant: 0 10px 25px -5px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 4px 15px -2px hsl(0 0% 0% / 0.2);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
